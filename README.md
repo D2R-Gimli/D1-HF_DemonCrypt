@@ -1,17 +1,49 @@
-Diablo 1 - Hellfire
-Ported DemonCrypt graphic tiles to Diablo 2 file format.
-Process: Upscaled, pixel edit to match exactly the D2 graphic tiles, adjusted the colors / darkness, cutout of all floor pixels from the walls, etc. etc.. (sh't load of work)
-Added a new waypoint graphic made with 4 floor tiles.
-Moved some "walls" to floor tiles - less size and easier usage.
+## 🔥 Diablo 1 – Hellfire Tile Conversion for Diablo 2
 
-The Main Indexes are used in this dt1 files are: (if you have or want avoid conflicts with other dt1 using the same Main Indexes):
-Main Index: 1 (L5_floor.dt1)
-Main Index: 2 (L5_walls.dt1)
-Main Index: 3 (L5_walls.dt1)
-Main Index: 4 (L5_walls.dt1)
-Main Index: 5 (L5_walls.dt1)
-Main Index: 6 (L5_walls.dt1)
-Main Index: 7 (L5_walls.dt1)
+**DemonCrypt Tiles → Diablo II DT1 Format**
 
-What else? Lets see how they work out as new Map :)
-Happy Mapping
+This project ports the DemonCrypt graphic tiles from Diablo 1 – Hellfire into the Diablo II .dt1 tile format.
+The goal was to preserve the original Hellfire atmosphere while making the tiles fully compatible with Diablo II’s mapping system.
+
+### 🎨 What Was Done
+
+    📈 Upscaled the original Hellfire tiles
+    
+    🎯 Pixel‑edited to match Diablo II tile structure and alignment
+    
+    🎨 Adjusted colors & darkness to blend naturally with D2’s palette (act0 color palette with #616161 grey background as transparent)
+    
+    ✂️ Cut out floor pixels from wall tiles for cleaner separation
+    
+    🌀 Created a new waypoint graphic using 4 custom floor tiles
+    
+    📦 Moved some wall graphics into floor tiles
+        Reduces file size
+        Makes mapping easier and more flexible
+
+This was a massive sh't amount of manual work — but the results are worth it.
+
+
+### 🗂️ DT1 Main Index Usage
+
+If you want to avoid conflicts with other DT1 files, here are the Main Indexes used:
+| **Main Index** | **Title used** |
+|----------------|----------------|
+| 1              | L5_floor.dt1   |
+| 2              | L5_walls.dt1   |
+| 3              | L5_walls.dt1   |
+| 4              | L5_walls.dt1   |
+| 5              | L5_walls.dt1   |
+| 6              | L5_walls.dt1   |
+| 7              | L5_walls.dt1   |
+
+
+These indexes follow the standard Diablo II tile grouping conventions.
+
+
+### 🗺️ Final Notes
+
+Let’s see how these tiles perform in a new map.
+If you gonna use them - **GIVE CREDIT!!**
+
+### Happy Mapping! 🎉
