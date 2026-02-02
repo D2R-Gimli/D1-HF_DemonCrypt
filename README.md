@@ -34,7 +34,7 @@ If you want to avoid conflicts with other DT1 files, here are the Main Indexes u
 | 3              | L5_walls.dt1   |
 | 4              | L5_walls.dt1   |
 | 5              | L5_walls.dt1   |
-| 6              | L5_walls.dt1   |
+| 6              | L5_floor.dt1, L5_walls.dt1   |
 | 7              | L5_walls.dt1   |
 
 
